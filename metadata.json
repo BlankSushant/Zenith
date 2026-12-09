@@ -1,0 +1,6 @@
+{
+  "name": "Zenith — AI Time Management Coach",
+  "description": "A spacious Zen productivity workspace with deterministic scheduling, habit tracking, productivity analytics, and a context-aware Gemini AI Coach.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
